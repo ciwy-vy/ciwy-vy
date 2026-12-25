@@ -1,79 +1,59 @@
 <div align="center">
 
-# ⟢ CIWY LABS ⟣
+<img src="banner.png" width="100%">
 
-### BUILD • BREAK • DEBUG • REPEAT
+# CIWY
 
-![CIWY](https://img.shields.io/badge/SYSTEM-ONLINE-0a0a0a?style=for-the-badge&color=7CFC00)
-
-</div>
-
----
-
-## ⟢ About Me
-
-I'm an independent developer passionate about
-Minecraft client development, software
-optimization, rendering and experimental projects.
-
-I enjoy understanding how systems work,
-breaking their limits and building my own
-solutions.
-
-> If it doesn't exist, I'll try to create it.
-
----
-
-## ⟢ Languages I Know
-
-<div align="center">
-
-![Java](https://img.shields.io/badge/Java-0a0a0a?style=for-the-badge&logo=openjdk&logoColor=7CFC00)
-
-![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=for-the-badge&logo=javascript&logoColor=7CFC00)
-
-![Python](https://img.shields.io/badge/Python-0a0a0a?style=for-the-badge&logo=python&logoColor=7CFC00)
-
-![Bash](https://img.shields.io/badge/Bash-0a0a0a?style=for-the-badge&logo=gnubash&logoColor=7CFC00)
-
-![HTML](https://img.shields.io/badge/HTML-0a0a0a?style=for-the-badge&logo=html5&logoColor=7CFC00)
-
-![CSS](https://img.shields.io/badge/CSS-0a0a0a?style=for-the-badge&logo=css&logoColor=7CFC00)
-
-</div>
-
-## ⟢ Tools & Technologies
-
-<div align="center">
-
-![Minecraft](https://img.shields.io/badge/Minecraft-0a0a0a?style=for-the-badge&color=0a0a0a)
-
-![Fabric](https://img.shields.io/badge/Fabric-0a0a0a?style=for-the-badge)
-
-![Gradle](https://img.shields.io/badge/Gradle-0a0a0a?style=for-the-badge&logo=gradle&logoColor=7CFC00)
-
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0a0a0a?style=for-the-badge&logo=githubactions&logoColor=7CFC00)
-
-![Android](https://img.shields.io/badge/Android-0a0a0a?style=for-the-badge&logo=android&logoColor=7CFC00)
-
-![Git](https://img.shields.io/badge/Git-0a0a0a?style=for-the-badge&logo=git&logoColor=7CFC00)
+![Status](https://img.shields.io/badge/STATUS-ONLINE-000000?style=for-the-badge&labelColor=000000&color=4CAF50)
 
 </div>
 
 ---
 
-## ⟢ Current Projects
+## About me
 
-- **CIWY Client** — Minecraft client development.
-- **Rendering Lab** — shader and renderer experiments.
-- **Performance Lab** — optimization research.
-- **Future projects** — experimental software.
+I'm interested in Minecraft client development,
+rendering and software optimization.
 
-## ⟢ Social Networks
+---
+
+## Languages I know
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=7CFC00)](https://instagram.com/zy_cz)
+![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=7CFC00)
+
+![Lua](https://img.shields.io/badge/Lua-000000?style=for-the-badge&logo=lua&logoColor=7CFC00)
+
+</div>
+
+---
+
+## Tools
+
+<div align="center">
+
+![Minecraft](https://img.shields.io/badge/Minecraft-000000?style=for-the-badge&logoColor=7CFC00)
+
+![Fabric](https://img.shields.io/badge/Fabric-000000?style=for-the-badge&logoColor=7CFC00)
+
+![Gradle](https://img.shields.io/badge/Gradle-000000?style=for-the-badge&logo=gradle&logoColor=7CFC00)
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=7CFC00)
+
+![Android](https://img.shields.io/badge/Android-000000?style=for-the-badge&logo=android&logoColor=7CFC00)
+
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=7CFC00)
+
+</div>
+
+---
+
+## Social networks
+
+<div align="center">
+
+[![Instagram](https://img.shields.io/badge/Instagram-zh__chery-000000?style=for-the-badge&logo=instagram&logoColor=7CFC00)](https://instagram.com/zh_chery)
 
 </div>
 
@@ -81,10 +61,6 @@ solutions.
 
 <div align="center">
 
-### NEVER STOP EXPERIMENTING.
-
-`CIWY LABS © 2026`
-
-![Status](https://img.shields.io/badge/STATUS-ALWAYS%20BUILDING-0a0a0a?style=flat-square&color=7CFC00)
+**Working on CIWY Client :3**
 
 </div>
